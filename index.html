@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rakshit Thakur | AI & Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================== NAV ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span><span class="logo-name">RT</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO ======================== -->
+  <section id="hero" class="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internships
+      </div>
+
+      <h1 class="hero-name">
+        <span class="glitch" data-text="RAKSHIT">RAKSHIT</span>
+        <span class="glitch name-accent" data-text="THAKUR">THAKUR</span>
+      </h1>
+
+      <div class="hero-subtitle">
+        <span class="sub-prefix">I build&nbsp;</span>
+        <span class="typewriter" id="typewriter"></span><span class="cursor-blink">_</span>
+      </div>
+
+      <p class="hero-desc">
+        BCA Student at Bahra University &middot; Aspiring AI Automation &amp; Backend Developer<br>
+        Turning ideas into intelligent systems, one line at a time.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary"><span>View Projects</span></a>
+        <a href="#contact"  class="btn btn-outline"><span>Contact Me</span></a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hstat">
+          <span class="hstat-num" data-target="2">0</span><span class="hstat-plus">+</span>
+          <span class="hstat-label">Projects Built</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="6">0</span><span class="hstat-plus">+</span>
+          <span class="hstat-label">Tech Skills</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-num">∞</span>
+          <span class="hstat-label">Learning Drive</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">// about me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Visual column -->
+        <div class="about-visual">
+          <div class="avatar-wrap">
+            <div class="avatar-ring-outer"></div>
+            <div class="avatar-ring-inner"></div>
+            <div class="avatar-core">
+              <span class="avatar-initials">RT</span>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="acard">
+              <span class="acard-icon">🎓</span>
+              <div>
+                <span class="acard-label">Degree</span>
+                <span class="acard-value">BCA — Computer Applications</span>
+              </div>
+            </div>
+            <div class="acard">
+              <span class="acard-icon">🏛️</span>
+              <div>
+                <span class="acard-label">University</span>
+                <span class="acard-value">Bahra University, HP</span>
+              </div>
+            </div>
+            <div class="acard">
+              <span class="acard-icon">🚀</span>
+              <div>
+                <span class="acard-label">Focus</span>
+                <span class="acard-value">AI Automation &amp; Backend</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text">
+          <p class="about-intro">
+            Hey! I'm <strong>Rakshit Thakur</strong>, a passionate BCA student on a mission to master
+            <em>AI Automation</em> and <em>Backend Development</em>.
+          </p>
+          <p>
+            Currently in my first year at Bahra University, I'm building a solid foundation in
+            computer science. My journey started with curiosity about how intelligent systems work —
+            and that curiosity quickly turned into deep passion for programming and problem-solving.
+          </p>
+          <p>
+            I'm sharpening my skills in <strong>Python</strong> and <strong>C++</strong>,
+            diving into <strong>Data Structures &amp; Algorithms</strong>, and exploring
+            <strong>Object-Oriented Programming</strong>. I actively use <strong>Git</strong>
+            for version control and am working toward building production-ready backend systems.
+          </p>
+          <p>
+            My goal: become a full-fledged <strong>AI Automation &amp; Backend Developer</strong> —
+            building intelligent APIs, automation pipelines, and scalable systems that solve
+            real-world problems.
+          </p>
+          <div class="about-tags">
+            <span class="chip">Python</span>
+            <span class="chip">C++</span>
+            <span class="chip">DSA</span>
+            <span class="chip">OOP</span>
+            <span class="chip">Git</span>
+            <span class="chip">Backend Dev</span>
+            <span class="chip">AI Automation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SKILLS ======================== -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">// skills</span>
+        <h2 class="section-title">Tech Arsenal</h2>
+        <p class="section-sub">Technologies I work with &amp; actively learning</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-cat">
+          <h3 class="cat-title"><span>⚡</span> Languages</h3>
+          <div class="skill-list">
+            <div class="skill-row"><span class="skill-icon">🐍</span><div class="skill-info"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div><span class="skill-pct">75%</span></div>
+            <div class="skill-row"><span class="skill-icon">⚙️</span><div class="skill-info"><span class="skill-name">C++</span><div class="skill-bar"><div class="skill-fill" data-w="60"></div></div></div><span class="skill-pct">60%</span></div>
+            <div class="skill-row"><span class="skill-icon">🌐</span><div class="skill-info"><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" data-w="45"></div></div></div><span class="skill-pct">45%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3 class="cat-title"><span>🧠</span> Concepts</h3>
+          <div class="skill-list">
+            <div class="skill-row"><span class="skill-icon">🔗</span><div class="skill-info"><span class="skill-name">Data Structures</span><div class="skill-bar"><div class="skill-fill" data-w="70"></div></div></div><span class="skill-pct">70%</span></div>
+            <div class="skill-row"><span class="skill-icon">🏗️</span><div class="skill-info"><span class="skill-name">OOP Principles</span><div class="skill-bar"><div class="skill-fill" data-w="65"></div></div></div><span class="skill-pct">65%</span></div>
+            <div class="skill-row"><span class="skill-icon">📊</span><div class="skill-info"><span class="skill-name">Algorithms</span><div class="skill-bar"><div class="skill-fill" data-w="55"></div></div></div><span class="skill-pct">55%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3 class="cat-title"><span>🛠️</span> Tools</h3>
+          <div class="skill-list">
+            <div class="skill-row"><span class="skill-icon">🔀</span><div class="skill-info"><span class="skill-name">Git &amp; GitHub</span><div class="skill-bar"><div class="skill-fill" data-w="70"></div></div></div><span class="skill-pct">70%</span></div>
+            <div class="skill-row"><span class="skill-icon">💻</span><div class="skill-info"><span class="skill-name">Linux / CLI</span><div class="skill-bar"><div class="skill-fill" data-w="40"></div></div></div><span class="skill-pct">40%</span></div>
+            <div class="skill-row learning"><span class="skill-icon">🤖</span><div class="skill-info"><span class="skill-name">AI Automation <em class="learning-pill">Learning</em></span><div class="skill-bar"><div class="skill-fill orange" data-w="30"></div></div></div><span class="skill-pct">30%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3 class="cat-title"><span>📡</span> Backend <em class="learning-pill">Learning</em></h3>
+          <div class="skill-list">
+            <div class="skill-row learning"><span class="skill-icon">🚀</span><div class="skill-info"><span class="skill-name">REST APIs</span><div class="skill-bar"><div class="skill-fill orange" data-w="35"></div></div></div><span class="skill-pct">35%</span></div>
+            <div class="skill-row learning"><span class="skill-icon">🗄️</span><div class="skill-info"><span class="skill-name">Databases</span><div class="skill-bar"><div class="skill-fill orange" data-w="25"></div></div></div><span class="skill-pct">25%</span></div>
+            <div class="skill-row learning"><span class="skill-icon">⚡</span><div class="skill-info"><span class="skill-name">FastAPI / Flask</span><div class="skill-bar"><div class="skill-fill orange" data-w="20"></div></div></div><span class="skill-pct">20%</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== EDUCATION ======================== -->
+  <section id="education" class="education section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">// education</span>
+        <h2 class="section-title">Academic Path</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Current -->
+        <div class="tl-item active">
+          <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <span class="tl-year">2025 – 2027</span>
+              <span class="tl-status">Ongoing</span>
+            </div>
+            <h3 class="tl-degree">Bachelor of Computer Applications (BCA)</h3>
+            <p class="tl-school">🏛️ Bahra University, Solan, Himachal Pradesh</p>
+            <div class="tl-details">
+              <div class="tl-detail"><span>📚</span><span>Core: Programming, DSA, DBMS, Networks, Mathematics</span></div>
+              <div class="tl-detail"><span>🎯</span><span>Focus: AI/ML, Backend Development, Software Engineering</span></div>
+              <div class="tl-detail"><span>💡</span><span>Self-learning: Python, C++, Git, REST APIs, Automation</span></div>
+            </div>
+            <div class="tl-chips">
+              <span class="chip sm">Python</span>
+              <span class="chip sm">C++</span>
+              <span class="chip sm">DBMS</span>
+              <span class="chip sm">Networks</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Past -->
+        <div class="tl-item">
+          <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <span class="tl-year">2023 – 2025</span>
+              <span class="tl-status done">Completed</span>
+            </div>
+            <h3 class="tl-degree">Higher Secondary — 12th Grade</h3>
+            <p class="tl-school">📖 Science Stream · Mathematics &amp; Computer Science</p>
+            <div class="tl-details">
+              <div class="tl-detail"><span>💻</span><span>Introduction to Programming &amp; Computer Fundamentals</span></div>
+              <div class="tl-detail"><span>📐</span><span>Mathematics &amp; Physics — Built analytical thinking foundation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROJECTS ======================== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">// projects</span>
+        <h2 class="section-title">What I've Built</h2>
+        <p class="section-sub">From learning experiments to real applications</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Featured -->
+        <div class="proj-card featured">
+          <div class="proj-top">
+            <span class="proj-icon">🌐</span>
+            <div class="proj-actions">
+              <a href="#" class="proj-btn" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="proj-btn" title="Live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <span class="proj-badge">⭐ Featured</span>
+          <h3 class="proj-title">Personal Portfolio Website</h3>
+          <p class="proj-desc">A modern, responsive portfolio showcasing skills and projects. Built with pure HTML, CSS &amp; JavaScript featuring dark theme, canvas particle animation, smooth scrolling, and interactive hover effects.</p>
+          <div class="proj-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+          </div>
+        </div>
+
+        <!-- Calculator -->
+        <div class="proj-card">
+          <div class="proj-top">
+            <span class="proj-icon">🧮</span>
+            <div class="proj-actions">
+              <a href="#" class="proj-btn" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="proj-btn" title="Live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">Scientific Calculator</h3>
+          <p class="proj-desc">A fully functional calculator with basic arithmetic and scientific operations. Built during early JavaScript learning, featuring keyboard support, expression parsing, and clean UI design.</p>
+          <div class="proj-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Coming Soon 1 -->
+        <div class="proj-card soon">
+          <div class="proj-top">
+            <span class="proj-icon">🤖</span>
+            <span class="soon-badge">Coming Soon</span>
+          </div>
+          <h3 class="proj-title">AI Task Automation Bot</h3>
+          <p class="proj-desc">A Python-based automation bot using AI APIs to handle repetitive tasks. Will include NLP processing, intelligent scheduling, and email/file automation pipelines.</p>
+          <div class="proj-tech soon-tech">
+            <span>Python</span><span>AI APIs</span><span>Automation</span>
+          </div>
+          <div class="proj-progress">
+            <span>Planning</span>
+            <div class="pbar"><div class="pbar-fill" style="width:15%"></div></div>
+            <span>15%</span>
+          </div>
+        </div>
+
+        <!-- Coming Soon 2 -->
+        <div class="proj-card soon">
+          <div class="proj-top">
+            <span class="proj-icon">⚡</span>
+            <span class="soon-badge">Coming Soon</span>
+          </div>
+          <h3 class="proj-title">REST API Backend</h3>
+          <p class="proj-desc">A scalable RESTful API built with FastAPI featuring user authentication, CRUD operations, PostgreSQL integration, and JWT token-based security. My first serious backend project.</p>
+          <div class="proj-tech soon-tech">
+            <span>Python</span><span>FastAPI</span><span>PostgreSQL</span>
+          </div>
+          <div class="proj-progress">
+            <span>Learning</span>
+            <div class="pbar"><div class="pbar-fill" style="width:10%"></div></div>
+            <span>10%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">// contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Open to internships, collaborations &amp; mentorship</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left -->
+        <div class="contact-left">
+          <h3 class="contact-heading">Get In Touch</h3>
+          <p class="contact-body">
+            I'm actively looking for internship opportunities in AI, Backend Development, or
+            any software engineering role where I can learn and contribute. Whether you have an
+            opportunity, want to collaborate, or just want to chat about tech — my inbox is always open!
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:hunter98164@gmail.com" class="clink">
+              <div class="clink-icon">✉️</div>
+              <div><span class="clink-label">Email</span><span class="clink-val">hunter98164@gmail.com</span></div>
+            </a>
+            <a href="https://github.com/Autarky-dev" target="_blank" rel="noopener" class="clink">
+              <div class="clink-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div><span class="clink-label">GitHub</span><span class="clink-val">github.com/Autarky-dev</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/rakshit-thakur-994960369" target="_blank" rel="noopener" class="clink">
+              <div class="clink-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div><span class="clink-label">LinkedIn</span><span class="clink-val">linkedin.com/in/rakshit-thakur-994960369</span></div>
+            </a>
+            <a href="https://x.com/Hunter124e" target="_blank" rel="noopener" class="clink">
+              <div class="clink-icon" style="font-size:1.1rem;font-weight:700;">𝕏</div>
+              <div><span class="clink-label">X (Twitter)</span><span class="clink-val">@Hunter124e</span></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right card -->
+        <div class="contact-card">
+          <div class="cc-status">
+            <span class="cc-dot"></span> Open to Opportunities
+          </div>
+          <h3>Looking For</h3>
+          <ul class="cc-list">
+            <li><span>🚀</span> AI / ML Internships</li>
+            <li><span>⚙️</span> Backend Development Internships</li>
+            <li><span>🤝</span> Open Source Collaboration</li>
+            <li><span>📚</span> Mentorship &amp; Guidance</li>
+          </ul>
+          <a href="mailto:hunter98164@gmail.com" class="btn btn-primary btn-block">
+            <span>Send Email</span>
+          </a>
+          <a href="#" class="btn btn-outline btn-block" style="margin-top:10px">
+            <span>Download CV</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="nav-logo">
+          <span class="logo-bracket">&lt;</span><span class="logo-name">RT</span><span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">Designed &amp; Built by <strong>Rakshit Thakur</strong> &middot; 2025</p>
+        <p class="footer-sub">HTML · CSS · JavaScript &nbsp;|&nbsp; Always Learning 🚀</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
